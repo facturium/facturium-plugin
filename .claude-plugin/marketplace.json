@@ -1,0 +1,28 @@
+{
+  "name": "facturium",
+  "owner": {
+    "name": "Facturium",
+    "url": "https://facturium.es"
+  },
+  "metadata": {
+    "description": "Plugin de Facturium para Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "facturium",
+      "source": "./",
+      "description": "Consulta tus facturas, clientes, gastos y el resumen del trimestre, y prepara borradores de factura que luego emites tú en Facturium.",
+      "homepage": "https://facturium.es/es/ayuda/conectar-tu-asistente-de-ia",
+      "category": "productivity",
+      "keywords": [
+        "facturium",
+        "facturacion",
+        "facturas",
+        "verifactu",
+        "ticketbai",
+        "mcp"
+      ]
+    }
+  ]
+}

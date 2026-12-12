@@ -1,0 +1,21 @@
+{
+  "name": "facturium",
+  "version": "0.1.0",
+  "description": "Facturium para Claude Code: consulta tus facturas, clientes, gastos y el resumen del trimestre, y prepara borradores de factura que luego emites tú en Facturium.",
+  "author": {
+    "name": "Facturium",
+    "url": "https://facturium.es"
+  },
+  "homepage": "https://facturium.es/es/ayuda/conectar-tu-asistente-de-ia",
+  "privacyPolicyUrl": "https://facturium.es/es/legal/privacy",
+  "keywords": [
+    "facturium",
+    "facturacion",
+    "facturas",
+    "verifactu",
+    "ticketbai",
+    "autonomos",
+    "espana",
+    "mcp"
+  ]
+}

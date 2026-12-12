@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "facturium": {
+      "type": "http",
+      "url": "https://facturium.es/mcp"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "facturium",
+  "version": "0.1.0",
+  "description": "Facturium para Codex: consulta tus facturas, clientes, gastos y el resumen del trimestre, y prepara borradores de factura que luego emites tú en Facturium.",
+  "author": {
+    "name": "Facturium",
+    "url": "https://facturium.es"
+  },
+  "homepage": "https://facturium.es/es/ayuda/conectar-tu-asistente-de-ia",
+  "keywords": [
+    "facturium",
+    "facturacion",
+    "facturas",
+    "verifactu",
+    "ticketbai",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Facturium",
+    "shortDescription": "Tus facturas de Facturium",
+    "longDescription": "Conecta tu cuenta de Facturium. Puedes consultar facturas, clientes y gastos, ver el resumen orientativo del trimestre y preparar clientes y borradores de factura. Al conectar entras en Facturium y eliges la cuenta y los permisos. Nunca emite, anula ni borra facturas. Los borradores los revisas y los emites tú en Facturium.",
+    "developerName": "Facturium",
+    "category": "Productivity",
+    "capabilities": [
+      "Consultar facturas, clientes y gastos",
+      "Ver el resumen del trimestre",
+      "Preparar borradores de factura"
+    ],
+    "websiteURL": "https://facturium.es",
+    "supportURL": "https://facturium.es/es/ayuda/conectar-tu-asistente-de-ia",
+    "privacyPolicyURL": "https://facturium.es/es/legal/privacy",
+    "termsOfServiceURL": "https://facturium.es/es/legal/terms-and-conditions",
+    "defaultPrompt": [
+      "¿Qué facturas he emitido este mes?",
+      "¿Cuánto he facturado este trimestre y cuánto IVA he repercutido?",
+      "Prepara un borrador de factura para mi último cliente."
+    ],
+    "brandColor": "#103C30",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
+}
