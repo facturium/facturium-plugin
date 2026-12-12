@@ -14,6 +14,7 @@
       "source": "./",
       "description": "Consulta tus facturas, clientes, gastos y el resumen del trimestre, y prepara borradores de factura que luego emites tú en Facturium.",
       "homepage": "https://facturium.es/es/ayuda/conectar-tu-asistente-de-ia",
+      "license": "MIT",
       "category": "productivity",
       "keywords": [
         "facturium",
